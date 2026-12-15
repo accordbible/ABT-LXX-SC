@@ -8,7 +8,7 @@ BibleMate `.bible` 格式发布，供 [AccordBible](https://accordbible.org) / [
 
 **版本 1 · 2026-12-15**
 **译者：** Eliran Wong（黄以兰）及 AI 协作
-**源项目：** <https://github.com/eliranwong/LXX-Rahlfs-1935>
+**源项目：** <https://github.com/accordbible/greek-septuagint>
 
 ---
 
@@ -105,4 +105,4 @@ Troidl 之修订（Open Scriptures）。完整致谢见各档「详情 ▸ 资�
 ## 引用格式
 
 Eliran Wong, *Accord Bible Translation — LXX（拉尔夫斯 1935）简体中文*, ABT-LXX-SC, 版本 1,
-<https://github.com/accordbible/ABT-LXX-SC>（源：<https://github.com/eliranwong/LXX-Rahlfs-1935>）。
+<https://github.com/accordbible/ABT-LXX-SC>（源：<https://github.com/accordbible/greek-septuagint>）。
