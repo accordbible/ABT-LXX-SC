@@ -1,189 +1,89 @@
 # ABT-LXX-SC
 
-**Accord Bible Translation — 七十士译本（拉尔夫斯 1935）简体中文版。** 由希腊文拉尔夫斯 1935
-标准版**直接译出**的全本《七十士译本》现代中文译本——涵盖全部 54 卷（**包括次经各卷**），
-逐词对齐希腊文原文，附 13 类学习注释（**19,162 条注释**）、段落标题、诗歌分行，以
-BibleMate `.bible` 格式发布，供 [AccordBible](https://accordbible.org) / [BibleMate AI](https://github.com/eliranwong/biblemate)
-生态系统使用。
+**Languages:** English ([this file](README.md)) · [简体中文 (README-SC.md)](README-SC.md)
 
-**版本 1 · 2026-12-15**
-**译者：** Eliran Wong（黄以兰）及 AI 协作
-**源项目：** <https://github.com/accordbible/greek-septuagint>
+# ABT-LXX-SC — Accord Bible Translation 同心聖經譯本
 
----
+**English release note · 简体中文版说明请读 [README-SC.md](README-SC.md)**
 
-## 下载
+**Accord Bible Translation (同心聖經譯本) — Septuagint, Simplified Chinese (Rahlfs 1935).**
+A complete Simplified Chinese translation of the entire Septuagint, made **directly from the
+Greek** of Alfred Rahlfs' standard 1935 edition — all 54 books, *including* the deuterocanonical
+books — with word-level Greek alignment, 13 types of study notes (**19,162 notes**), section
+headings, paragraph and poetic lineation, published as BibleMate `.bible` files for the
+[AccordBible](https://accordbible.org) /
+[BibleMate AI](https://github.com/eliranwong/biblemate) ecosystem.
 
-| 文件 | 内容 | 卷数／经文 | 注释 |
+**Version 1 · 2026-12-15**
+**Translation:** Eliran Wong, assisted by multiple AI models
+**Source project:** <https://github.com/accordbible/greek-septuagint>
+**Full documentation (English):** see the sibling English repo
+[ABT-LXX](https://github.com/accordbible/ABT-LXX#readme) — the base-text quality, the audited
+journey, the word-mapping method and the layout method are identical across the three languages.
+The Simplified edition was produced from the Traditional edition by a standardised, repeatedly
+verified conversion (fixpoint-checked, with a look-alike character whitelist) — not a blind
+code-point flip.
+
+## Downloads
+
+| File | What it is | Books / verses | Notes |
 | --- | --- | --- | --- |
-| [`ABT-LXX-SC.bible`](ABT-LXX-SC.bible) | **研读版**（建议）：全本 54 卷简体中文，含全部 13 类注释 | 54 卷 · 28,861 节 | 19,162 |
-| [`ABT-LXX-SC-a.bible`](ABT-LXX-SC-a.bible) | 希腊文别本（约书亚 A 卷、士师记 A 卷、多比传 S 本、但以理书帖奥多田本、苏撒拿传、彼勒与大龙） | 6 卷 · 1,475 节 | 328 |
+| [`ABT-LXX-SC.bible`](ABT-LXX-SC.bible) | **Study edition** (recommended): all 54 books in Simplified Chinese with the 13 note types | 54 books · 28,861 verses | 19,162 |
+| [`ABT-LXX-SC-a.bible`](ABT-LXX-SC-a.bible) | The alternate Greek texts as their own book set: Joshua A, Judges A, Tobit S, Daniel (Theodotion), Susanna (Th), Bel (Th) | 6 texts · 1,475 verses | 328 |
 
-英文版见 [ABT-LXX](https://github.com/accordbible/ABT-LXX)；繁体中文版见
-[ABT-LXX-TC](https://github.com/accordbible/ABT-LXX-TC)。
+Load a `.bible` file in the AccordBible app or a BibleMate-compatible reader.
 
-## 本版的特点
+## What makes this edition different
 
-**全本无遗。** 由创世记至玛喀比四书，连同所罗门诗篇与诸篇颂歌——正文 28,861 节，希腊文别本
-1,475 节另册收录，不作附注。希腊文原有一节未删，一节未增。
+- **Complete, and honest about it.** 28,861 verses in the main text; 1,475 verses of alternate
+  Greek readings beside them in their own file, not as footnotes. No verse of the Greek was
+  dropped, and no verse was invented. The five verses absent from the source (Exod 25:6, 32:9,
+  35:8, 35:15, 40:7) carry notes explaining why.
+- **Word-level alignment, verified.** Every Chinese span carries a `<en id="wl…">` tag linking it
+  to the exact Greek word it renders (623,693 morphology rows) — the same WordIDs as the English
+  and Traditional editions.
+- **A Septuagint reading stays a Septuagint reading.** The same three fixed governed choices as
+  the English: *this Greek* (a stiff sentence stays when the stiffness is the Greek); *one
+  glossary* (ψυχή keeps its own Chinese word, distinct from ζωή; ναός, ἱερόν and ἁγίασμα render
+  as three words); *the alternate text is its own text*.
+- **Claims, checked (as of 15 Dec 2026).** We state these carefully and welcome correction: we
+  believe this project's Chinese editions
+  ([ABT-LXX-TC](https://github.com/accordbible/ABT-LXX-TC),
+  [ABT-LXX-SC](https://github.com/accordbible/ABT-LXX-SC)) are **the first complete Traditional
+  and Simplified Chinese translations of the full Septuagint, made directly from the Greek text.**
+  As of December 2026 the nearest comparable project (彭國瑋譯本, <https://bible.ptpnm.org>) has
+  published seven LXX books and is ongoing; other online Chinese LXX material is a Chinese
+  rendering of Brenton's English or covers only parts of the corpus. We also believe it is **the
+  first Septuagint edition in any language carrying a comparable categorized study-note system**
+  (19,162 notes in one edition).
 
-**逐词对齐，经过验证。** 每段经文均附 `<en id="wl…">` 词级标记，连到该段译文所出自的**准确
-希腊文语词**（623,693 行形态学数据）。在 AccordBible 中点击词语，即可见到该希腊文词条的
-形态、词目与该处句义。
+## The 13 note types (study edition, ABT-LXX-SC.bible)
 
-**七十士译本译出，不改从希伯来本圣经的熟悉措辞。** 全书依三大固定原则：（一）**依据本
-希腊文**——希腊文生硬处，译文保留其生硬；（二）**一词一译**——ψυχή 译「生命」，与 ζώη
-「存活」有别；ναός、ἱερόν、ἁγίασμα 三词分别译出；（三）**别本自立为文**，不作他卷附注。
+8,080 Greek word-study notes ⊕ tap a word in the reader · 4,295 translators' notes ✱ · 663
+customs-and-culture 🏛 and 1,082 imagery ❦ notes with modern parallels · 944 grammar ✎ · 575
+backstory ⌂ · 483 LXX↔Hebrew differences ⇄ · 477 theological ✧ · 275 patristic ☦ · 289 New
+Testament use ✚ · 190 variants ⧖ · 182 units-and-measures ⚖ · 19 versification ⧉ · 1,608 section
+summaries. The icon legend is built into the file (详情 ▸ 资讯), in Simplified Chinese.
 
-**主张经查证（截至 2026-12-15）。** 以下主张经查核后慎重陈述，倘有疏漏，欢迎指正：
+## Studying with the Hebrew
 
-- 我们相信本项目的中文版（[繁体](https://github.com/accordbible/ABT-LXX-TC)、[简体](https://github.com/accordbible/ABT-LXX-SC)）是**首个从希腊文直译、涵盖全本七十士译本（含次经）、自由授权的完整繁体及简体中文译本**。截至 2026 年 12 月，最接近的同类计划（[彭国玮译本](https://bible.ptpnm.org)已出版七十士译本七卷，仍在进行中）；其余网上中文七十士译本材料多为布伦顿英译之中文转译或仅属部分篇幅。
-- 我们相信这也是**最早、以任何语言出版的七十士译本中规模可比的分类研读注释系统**（单一版本即含 19,162 条注释）。
+The G ⊕ word-study notes quote the Hebrew counterpart of the Greek word byte-exact; the ⇄ notes
+report LXX ↔ MT differences verse by verse; the ⧖ notes bring Dead Sea Scrolls and ancient-version
+readings behind the Greek; the ✚ notes show how the New Testament cites each passage and whether
+it follows the Septuagint or the Hebrew. Via
+[BibleMate AI](https://github.com/eliranwong/biblemate) the word tags connect to parallel
+morphology, Hebrew and lexicon data.
 
-简体版由繁体版经逐词校验的标准化转换程序生成，全程经同形异义字核查（opencc 转换并作
-多轮回检），再经词级对齐复验——不是盲目的编码替换。
+## License and base text
 
-## 高质量的经文与形态学底本
+**LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026,
+[CC BY-NC-SA 4.0](LICENSE.md). Copy and share with credit, changes declared, share-alike;
+commercial use needs permission through the project page. Base text: CATSS/CCAT Septuagint
+morphology (TLG · CATSS), corrections by James Tauber and David Troidl — full credits in each
+file's Details ▸ Information.
 
-译文立于多年积累的学术底层（自 2017 年开始建设）：
+## How to cite
 
-- **希腊文底本：** Alfred Rahlfs《Septuaginta》（1935），采用 CATSS/CCAT 计算机文本
-  （源自 TLG，经 CATSS 依哥廷根版校核），并经 James Tauber 与 David Troidl 修订形态学标注。
-- **一词一行。** 623,693 行形态学数据——形态、词目、词性、音译、发音、英文释义及该句所取
-  之义，涵盖正文与别本全部语词。
-- **形态学数据经多轮校正**，收录于本版之前已完成 Marvel/BibleMate 词级复核。
-
-## 译文如何产生
-
-- 句对句直译；希腊文以 καί 起句，译文以「并且」起句。
-- 现代中文：不用古旧称谓；名目清单保留清单；引语至三层嵌套，逐一于章末合口。
-- 人名用读者熟悉的通用中文译名；希腊文双关处保留原文语气。
-- 诗歌分行贴合本译文句读；章内分题由本译文自拟，非取自其他译本。
-- AI 协作而非机器直转：依固定成文原则逐卷翻译，再经项目核验流程（经文清单逐卷核对；
-  标题、分行、标记与注释编号各立专档核验）。
-
-## 词语如何对齐希腊文
-
-凡有译文的中文片段均以 `<en id="wlWORDID">…</en>` 包裹。编号来自本项目形态学表的 WordID
-（623,693 行，涵盖正文与别本），同一编号亦填入该词的 `Translation` 栏——一套对齐，一处校正。
-（`wl` 为本七十士译本的编号方案，非斯特朗编号。）
-
-文中所见规则：
-
-- 一个标记可包含译出同一希腊文语词的数个中文词；同一 WordID 亦可在同节出现两次——当其译文
-  被其他词隔开时（如一个动词的“你们要”……“成为”），诗歌分行处标记先闭后开、沿用同一
-  WordID，对齐不改。
-- 英文不译出的希腊文（通常是冠词）不设标记，`Translation` 为空。标点在标记之外，唯同属一个
-  希腊文语词之内的标点除外。
-- 对齐按节逐一进行，参照逐词释义与词典释义，按固定次序：先锁定多词片语；实义词自左至右
-  配对；交换检查剔除误配；其后冠词、介词、连词（καί 先于 δέ）、系词与助动词各取其词；
-  余词就近归属。
-- 产出的核验条件：**剥去标记后，须重建出与原文完全一致的逐节译文**。建档程序在正文 28,861
-  节或别本 1,475 节任何一节失败时拒绝存档。最终建档中，522,297 行形态学数据带有该句译文；
-  空行设计如此（冠词）。
-
-## 标题、分段与诗歌分行如何制作
-
-三者皆为编辑性设计，取自本译文的措辞（中文版取自相应中文），不接受其他圣经大纲——它们
-会以另一底本的内容错置经节。
-
-**标题**（正文 1,608 条，分布 1,136 章；288 章不止一条）：第二轮编辑，在本译文的主题转换
-句式处开新段——“这些是……的世代”“耶和华的话”“事情发生”、律法书中的新“若……”条例，
-以及创世记第一章的每一个“神说：要”。创世记第一章因此有**九**条标题，每个创造之声一条。
-标题命名其事，不作句首摘录：“神造了天与地”→“天与地的创造”（The Making of the Sky and
-the Earth）；亚伯拉罕之死 → The Death of Abraam；诗 23 叠句 → The King of Glory。别本另有
-94 条标题，分布 52 章。
-
-**分段**：于本译文场景转换句式处开新段（`<br><br>`）；相连讲话保持同段。
-
-**诗歌**（约伯记、诗篇、箴言、雅歌、耶利米哀歌、便西拉智训、智慧篇、所罗门诗篇、诵歌）：
-每节自成一行并缩排，节内遇本译文的 `. ? ! ;`（引号之外）另起新行。分行置于 `<verse>` 元素
-之内——阅读程序在该处才会分行——以 `&emsp;&emsp;` 缩排。原先含在词语标记内的 555 个分行
-已修正：标记在分行前关闭、于下一行以同一 WordID 重新开启，逐词对齐处处不变。诗篇题注保留在
-经节行上。
-
-## 13 类注释（研读版 ABT-LXX-SC.bible）
-
-| | 类别 | 条数 |
-| --- | --- | --- |
-| ⊕ | G——希腊文研究注（词级，点击词语） | 8,080 |
-| ✱ | T——译者注 | 4,295 |
-| 🏛 | C——文化习俗注（古代近东·第二圣殿·希腊罗马），附现代对照 | 663 |
-| ❦ | I——意象与修辞注，附现代对照 | 1,082 |
-| ✎ | E——释义注（语法、句法、惯用语、翻译技巧） | 944 |
-| ⌂ | B——背景注（历史、地理、考古） | 575 |
-| ⇄ | D——七十士译本与马索拉文本差异注 | 483 |
-| ✚ | X——新约引用注 | 289 |
-| ✧ | H——神学注 | 477 |
-| ☦ | P——教父注（早期犹太与基督教作家） | 275 |
-| ⧖ | V——文本异文注（死海古卷及古译本所见希腊文读法） | 190 |
-| ⚖ | U——度量衡与钱币注（附现代当量） | 182 |
-| ⧉ | F——编排注（章节编号与次序差异） | 19 |
-| — | S——段落撮要（点击段标题） | 1,608 |
-
-注释类型图例已内建于文件之中（详情 ▸ 资讯），开卷即明。
-
-## 对照希伯来文的研读功能
-
-- **G ⊕ 研究注**逐词引出该希腊文词语的**希伯来文对应**，原文逐字准确。
-- **D ⇄ 差异注**逐节列出七十士译本与马索拉文本的差异——增补、省略、语序，以及七十士译本
-  所反映的另一种希伯来底本。
-- **V ⧖ 异文注**引出死海古卷与古代译本所见、位于希腊文背后的希伯来读法。
-- **X ✚ 引用注**说明新约如何引用本段经文——依七十士译本抑或希伯来文本。
-- 经 [BibleMate AI](https://github.com/eliranwong/biblemate)，词级标记可连通平行希腊文形态
-  学、希伯来文与词典数据，作跨语言研读。
-
-## 这一路走来——成形、受审、琢磨
-
-本版并非一次完成。以下逐步列出每一阶段，以及各阶段所作的核验。
-
-**1 · 数据基座（2017–2026）。** 七十士译本 623,693 个希腊文语词每词赋予永久 WordID，其后
-词目与形态学（CCAT 代码，并入 James Tauber 修订）、SBL 音译、发音、英文提示与词典——全案
-运行于同一形态学表。
-
-**2 · 直译本文。** 希腊文依三大固定原则**逐卷直译**，并立定早期词汇表；同步撰写约 2,770 条
-译者注。纯文本先定稿，其后方始对齐标注。
-
-**3 · 打包与词级标注。** 每个英文词系于所属希腊文 WordID（`<en id="wl…">`），标题与诗歌分行
-由本译文生成（见上一节），各自立档。
-
-**4 · 审核一：人名（2026 年 12 月）。** 有读者发现 `Iouda`（当为 Judah），遂系统性清查约
-4,900 个大写字串，辅以形态学交叉核对，得出 **113 对希腊式→英文式人名修正**（Elias→Elijah、
-Hierosolyma→Jerusalem、Iermias→Jeremiah 等），应用于各档与词表。
-
-**5 · 审核二：逐词释义。** 统计比对发现释义错置于邻近词上，**修正 545 处**——同一缺陷亦见于
-词级标记，由此引出审核三。
-
-**6 · 审核三：全本对齐复核（2026 年 12 月）。** 统计标记法标出 7,596 节（25%）可疑；抽核得
-98% 属实缺陷，故进行全本复核：语言模型逐批审阅每节，每笔更动均经程序验证并逐一记录。
-**第一轮将 215,782 个英文词移正至所属希腊文语词，涉及 27,569 节；第二、三轮递减（0.48%、
-0.21%）至抽样收敛。** 每轮之后由独立验证程序证明：英文经文未更改一字、标记编号全部有效、
-显示层与经文表标记逐节一致、`Translation` 与标记内容相符、SQLite 完整性为 ok。坦诚之限：
-此等核验证明一致性与文本未变，而非逐一人脑复核；故全程以随机抽样量度，至再进一轮仅能移动
-约 0.1% 时方告终止。最初建档脚本其后**删除**，以免旧错映射重生；受审后的档案即为母本。
-
-**7 · 顺读（refined）版。** 在直译本之上另立一层：先以 8 段选段（219 节）试作并签核；全本
-30,336 节润顺（1,108 节不变／23,197 节轻改／6,031 节重改），风格指南不得触动希腊文本义；
-独立漂移复核 1,090 节高危经文，得 42 处修正；可读性改善（Flesch-Kincaid 年级 7.82 → 6.98，
-清单度量与数字全数保留）；顺读文本之词级对齐再度复核，752 节抽样残差 **0.26%**，其后修正。
-各项验证全部归零。
-
-**8 · 研读注释计划。** 上述 13 类注释（本档 19,162 条）逐波撰写，每波须通过核验系列——注释
-编号、标记次序、原文引文逐字对验形态学表、经节锚点逐版本确认存在、体例规则——方可收录。
-
-**9 · 中文版。** 繁体版由希腊文以同一固定原则直译；19,162 条注释以同一核验系列映中文；简体版
-由繁体版经标准化多次验证转换生成，并非盲目码位替换。
-
-## 授权与底本致谢
-
-**LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026，
-[CC BY-NC-SA 4.0](LICENSE.md)。可自由复制分享：须具名出处、声明修改、以相同条款发布衍生
-作品；商业使用须另行授权（经源项目页面联络）。
-
-底本致谢：CATSS/CCAT 七十士译本形态学数据（TLG · CATSS，Robert Kraft 团队），Tauber 与
-Troidl 之修订（Open Scriptures）。完整致谢见各档「详情 ▸ 资讯」。
-
-## 引用格式
-
-Eliran Wong, *Accord Bible Translation — LXX（拉尔夫斯 1935）简体中文*, ABT-LXX-SC, 版本 1,
-<https://github.com/accordbible/ABT-LXX-SC>（源：<https://github.com/accordbible/greek-septuagint>）。
+Eliran Wong, *Accord Bible Translation 同心聖經譯本 — LXX (Rahlfs 1935), Simplified Chinese*,
+ABT-LXX-SC, version 1, <https://github.com/accordbible/ABT-LXX-SC>
+(source: <https://github.com/accordbible/greek-septuagint>).
