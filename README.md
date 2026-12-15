@@ -17,7 +17,7 @@ BibleMate `.bible` 格式发布，供 [AccordBible](https://accordbible.org) / [
 | 文件 | 内容 | 卷数／经文 | 注释 |
 | --- | --- | --- | --- |
 | [`ABT-LXX-SC.bible`](ABT-LXX-SC.bible) | **研读版**（建议）：全本 54 卷简体中文，含全部 13 类注释 | 54 卷 · 28,861 节 | 19,162 |
-| [`ABT-LXX-SC-a.bible`](ABT-LXX-SC-a.bible) | 希腊文别本（约书亚 A 卷、士师记 A 卷、多比传 S 本、但以理书帖奥多田本、苏撒拿传、彼勒与大龙） | 6 卷 · 1,475 节 | 204 |
+| [`ABT-LXX-SC-a.bible`](ABT-LXX-SC-a.bible) | 希腊文别本（约书亚 A 卷、士师记 A 卷、多比传 S 本、但以理书帖奥多田本、苏撒拿传、彼勒与大龙） | 6 卷 · 1,475 节 | 328 |
 
 英文版见 [ABT-LXX](https://github.com/accordbible/ABT-LXX)；繁体中文版见
 [ABT-LXX-TC](https://github.com/accordbible/ABT-LXX-TC)。
