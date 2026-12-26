@@ -193,12 +193,11 @@ Hierosolyma→Jerusalem、Iermias→Jeremiah 等），应用于各档与词表�
 
 ## 授权与底本致谢
 
-**LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026，
-[CC BY-NC-SA 4.0](LICENSE.md)。可自由复制分享：须具名出处、声明修改、以相同条款发布衍生
-作品；商业使用须另行授权（经源项目页面联络）。
+本版可依下列授权条款**自由进行数字／电子发布**（须具名出处、声明修改、以相同条款发布衍生作品）。凡涉及**实体印刷出版**（或商业用途），请先来信联络 Eliran Wong（<support@gospelchurch.org>）取得授权。
 
-底本致谢：CATSS/CCAT 七十士译本形态学数据（TLG · CATSS，Robert Kraft 团队），Tauber 与
-Troidl 之修订（Open Scriptures）。完整致谢见各档「详情 ▸ 资讯」。
+<a href="https://github.com/accordbible/ABT-LXX-SC">Accord Bible Translation - Septuagint</a> © 2026 by <a href="https://github.com/accordbible">Eliran Wong</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+
+详见 [LICENSE.md](LICENSE.md)。底本致谢：CATSS/CCAT 七十士译本形态学数据（TLG · CATSS，Robert Kraft 团队），Tauber 与 Troidl 之修订（Open Scriptures）。完整致谢见各档「详情 ▸ 资讯」。
 
 ## 引用格式
 
