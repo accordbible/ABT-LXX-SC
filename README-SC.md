@@ -2,13 +2,18 @@
 
 **Languages:** English ([this file](README.md)) · [简体中文](README-SC.md)
 
-**Accord Bible Translation — 七十士译本（拉尔夫斯 1935）简体中文版。** 由希腊文拉尔夫斯 1935
+**同心圣经七十士译本（拉尔夫斯 1935）简体中文版。** 由希腊文拉尔夫斯 1935
 标准版**直接译出**的全本《七十士译本》现代中文译本——涵盖全部 54 卷（**包括次经各卷**），
 逐词对齐希腊文原文，附 13 类学习注释（**19,162 条注释**）、段落标题、诗歌分行，以
 BibleMate `.bible` 格式发布，供 [AccordBible](https://accordbible.org) / [BibleMate AI](https://github.com/eliranwong/biblemate)
 生态系统使用。
 
-**版本 1 · 2026-12-15**
+**版本系列：**
+- 英文版：<https://github.com/accordbible/ABT-LXX>
+- 繁体中文版（同心聖經七十士譯本）：<https://github.com/accordbible/ABT-LXX-TC>
+- 简体中文版（同心圣经七十士译本）：<https://github.com/accordbible/ABT-LXX-SC>（本仓库）
+
+**版本 1.1 · 2026-12-26**
 **译者：** Eliran Wong（黄以兰）及 AI 协作
 **源项目：** <https://github.com/accordbible/greek-septuagint>
 
@@ -176,6 +181,16 @@ Hierosolyma→Jerusalem、Iermias→Jeremiah 等），应用于各档与词表�
 **9 · 中文版。** 繁体版由希腊文以同一固定原则直译；19,162 条注释以同一核验系列映中文；简体版
 由繁体版经标准化多次验证转换生成，并非盲目码位替换。
 
+**10 · 审核四：BDAG／LSJ 词典校核与词级标记审核（v1.1，2026 年 12 月）。** 由
+[ABT-LXX-TC v1.1](https://github.com/accordbible/ABT-LXX-TC) 经 OpenCC（`t2s`）标准化转换并同步：
+自动化词典审核扫描全本 623,693 笔希腊文与中文对应，仅标出 7 处（0.001%），经直接查证 BDAG／LSJ
+后全部确认并套用于 `ABT-LXX-SC.bible`（完整保留全部 19,162 条研读注释）：**Group SC-1（3 处纯词级
+标记校正，经文纯文字零变动）**为出 2:16、出 3:6、出 22:15；**Group SC-2（4 处希腊文词义修正，与
+`ABT-LXX v1.1` 及 `ABT-LXX-TC v1.1` 同步）**为创 8:11（`橄榄叶小枝`）、伯 20:26（`无法扑灭的`）、
+箴 21:18（`赎价`）、玛三 5:17（`在眼前的宴饮中长久地受到礼遇`）。完整逐案复核与修订前后对照见
+[`LEXICAL_AUDIT_v1.1-SC.md`](LEXICAL_AUDIT_v1.1-SC.md)（英文版见
+[`LEXICAL_AUDIT_v1.1.md`](LEXICAL_AUDIT_v1.1.md)）。
+
 ## 授权与底本致谢
 
 **LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026，
@@ -187,5 +202,5 @@ Troidl 之修订（Open Scriptures）。完整致谢见各档「详情 ▸ 资�
 
 ## 引用格式
 
-Eliran Wong, *Accord Bible Translation — LXX（拉尔夫斯 1935）简体中文*, ABT-LXX-SC, 版本 1,
+Eliran Wong, *同心圣经七十士译本（拉尔夫斯 1935）简体中文*, ABT-LXX-SC, 版本 1.1,
 <https://github.com/accordbible/ABT-LXX-SC>（源：<https://github.com/accordbible/greek-septuagint>）。
